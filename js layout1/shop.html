@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ec Filter Bottles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: ' ADLaM Display';
+        }
+
+        .navbar-brand img {
+            width: 300px;
+            margin-right: 10px;
+        }
+
+        .navbar-nav li {
+            font-size: 20px;
+        }
+
+        .d-flex {
+            font-size: 25px;
+        }
+
+
+        .banner {
+            background: url('') no-repeat center center;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            height: 700px;
+        }
+
+        .banner h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .product-section {
+            display: flex;
+            gap: 20px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .product-left,
+        .product-right {
+            flex: 1 1 45%;
+            max-width: 45%;
+        }
+
+        .product-left img,
+        .product-right img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        @media (max-width: 768px) {
+            .product-section {
+                flex-direction: column;
+            }
+
+            .product-left,
+            .product-right {
+                max-width: 100%;
+            }
+        }
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .category {
+            background: linear-gradient(135deg, #00b4d8, #0077b6);
+            color: rgb(19, 18, 18);
+            text-decoration: none;
+            padding: 12px 28px;
+            font-size: 20px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .category:hover {
+            background: linear-gradient(135deg, #0096c7, #023e8a);
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(0, 150, 200, 0.4);
+        }
+
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.2em;
+            color: #0077b6;
+            margin: 10px 0;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        .stars {
+            color: gold;
+            margin: 10px 0;
+        }
+
+        .add-btn {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+
+        .add-btn:hover {
+            background-color: #005f4a;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3 sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold text-primary" href="#">
+                <img src="logo.png" alt="Logo">
+
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav fw-semibold">
+                    <li class="nav-item"><a class="nav-link text-primary" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="our story.html">Our Story</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="technology.html">Technology</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center ms-3">
+                    <a href="signin.html" class="text-primary me-3"><i class="bi bi-person"></i></a>
+                    <a href="cart.html" class="text-primary"><i class="bi bi-cart"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="product-section">
+
+
+        <div class="product-left">
+            <img id="productSlide" img src="Eco Friendly filter water bottles/image 2 (10).png"
+                class="d-block w-80 h-80 rounded" height="500px" width="500px" alt="Go Berkey Kit">
+        </div>
+
+        <div class="product-right">
+            <img src="https://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/1/2015/07/Sale-Sale-Everywhere-02.png"
+                class="d-block w-80 h-80 rounded" height="500px" width="500px" alt="Filtered Water">
+
+        </div>
+    </div>
+    </div>
+
+
+    <div class="categories">
+        <a href="shop.html" class="category">Water Bottles</a>
+        <a href="accessories.html" class="category">Accessories</a>
+    </div>
+
+    <div class="products">
+
+
+        <div class="product">
+            <img src="Eco Friendly filter water bottles/image 3.png" alt="Large Water Purifier Bottle" />
+            <h3>Large Water Purifier Bottle (25oz / 750cl)</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">Rs. 4800/- <span class="original-price">Rs. 5200/-</span></div>
+            <a href="add.html">
+                <button class="add-btn" onclick="addToCart('Single Bottle')">Add to Cart</a></button>
+        </div>
+
+
+        <div class="product">
+            <img src="Eco Friendly filter water bottles/image 2 (14).png" alt="Couples Bundle" />
+            <h3>Couples Value Bundle (2 x 25oz)</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">Rs. 7800/- <span class="original-price">Rs. 8800/-</span></div>
+            <button class="add-btn" onclick="addToCart('Couples Bundle')">Add to Cart</button>
+        </div>
+
+
+        <div class="product">
+            <img src="Eco Friendly filter water bottles/image 2 (15).png" alt="Family Bundle" />
+            <h3>Family Value Bundle (4 x 25oz)</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">Rs. 15900/- <span class="original-price">Rs. 17600/-</span></div>
+            <button class="add-btn" onclick="addToCart('Family Bundle')">Add to Cart</button>
+        </div>
+    </div>
+
+
+    <div class="products">
+
+
+        <div class="product">
+            <img src="Eco Friendly filter water bottles/image 2 (16).png" alt="Large Water Purifier Bottle" />
+            <h3>Large Water Purifier Bottle (25oz / 750cl)</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">Rs. 4800/- <span class="original-price">Rs. 5200/-</span></div>
+            <button class="add-btn" onclick="addToCart('Single Bottle')">Add to Cart</button>
+        </div>
+
+
+        <div class="product">
+            <img src="Eco Friendly filter water bottles/image 2 (18).png" alt="Couples Bundle" />
+            <h3>Couples Value Bundle (2 x 25oz)</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">Rs. 7800/- <span class="original-price">Rs. 8800/-</span></div>
+            <button class="add-btn" onclick="addToCart('Couples Bundle')">Add to Cart</button>
+        </div>
+
+
+        <div class="product">
+            <img src="Eco Friendly filter water bottles/image 2 (19).png" alt="Family Bundle" />
+            <h3>Family Value Bundle (4 x 25oz)</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">Rs. 15900/- <span class="original-price">Rs. 17600/-</span></div>
+            <button class="add-btn" onclick="addToCart('Family Bundle')">Add to Cart</button>
+        </div>
+    </div>
+
+
+    <section style="background-color:#fdfdfd; padding:60px 20px; font-family:'Segoe UI', sans-serif;">
+        <div style="max-width:1200px; margin:auto;">
+            <h2 style="text-align:center; color:#007a5e;">Shop Filtration Bottles</h2>
+
+
+            <div style="display:flex; flex-wrap:wrap; gap:40px; justify-content:center; margin-top:40px;">
+                <div class="product">
+                    <img src="Eco Friendly filter water bottles/image 2.png" alt="OKO Green Bottle" />
+                    <h3>OKO Original Filtration Bottle (Green)</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price">Rs. 3500/- <span class="original-price">Rs. 4200/-</span></div>
+                    <button class="add-btn" onclick="addToCart('OKO Green')">Add to Cart</button>
+                </div>
+
+                <div class="product">
+                    <img src="Eco Friendly filter water bottles/image 2 (2).png" alt="OKO Red Bottle" />
+                    <h3>OKO Original Filtration Bottle (Red)</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price">Rs. 3500/- <span class="original-price">Rs. 4200/-</span></div>
+                    <button class="add-btn" onclick="addToCart('OKO Red')">Add to Cart</button>
+                </div>
+
+                <div class="product">
+                    <img src="Eco Friendly filter water bottles/image 2 (4).png" alt="OKO Blue Bottle" />
+                    <h3>OKO Original Filtration Bottle (Blue)</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price">Rs. 3500/- <span class="original-price">Rs. 4200/-</span></div>
+                    <button class="add-btn" onclick="addToCart('OKO Blue')">Add to Cart</button>
+                </div>
+            </div>
+
+
+            <h2 style="text-align:center; color:#007a5e; margin-top:60px;">GeoPress Purifier + Cover</h2>
+            <div style="display:flex; flex-wrap:wrap; gap:40px; justify-content:center; margin-top:40px;">
+                <div class="product">
+                    <img src="Eco Friendly filter water bottles/image 2 (6).png" alt="GeoPress Olive" />
+                    <h3>24oz GeoPress Purifier + Cover (Olive Green)</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price">Rs. 3650/- <span class="original-price">Rs. 4150/-</span></div>
+                    <button class="add-btn" onclick="addToCart('GeoPress Olive')">Add to Cart</button>
+                </div>
+
+                <div class="product">
+                    <img src="Eco Friendly filter water bottles/image 2 (8).png" alt="GeoPress Black" />
+                    <h3>24oz GeoPress Purifier + Cover (Black)</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price">Rs. 3650/- <span class="original-price">Rs. 4150/-</span></div>
+                    <button class="add-btn" onclick="addToCart('GeoPress Black')">Add to Cart</button>
+                </div>
+
+                <div class="product">
+                    <img src="Eco Friendly filter water bottles/image 2 (10).png" alt="GeoPress Brown" />
+                    <h3>24oz GeoPress Purifier + Cover (Brown)</h3>
+                    <div class="stars">★★★★★</div>
+                    <div class="price">Rs. 3650/- <span class="original-price">Rs. 4150/-</span></div>
+                    <button class="add-btn" onclick="addToCart('GeoPress Brown')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer style="
+  background: url('https://www.aquaread.com/blog/wp-content/uploads/2022/07/marine-water.jpeg') no-repeat center center;
+  background-size: cover;
+  color: #d1d6d7;
+  font-size: 20px;
+  font-weight: bolder;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+">
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+
+
+            <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+                <h3>Quick Links</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="home.html" style="color: #ccc; text-decoration: none;">Home</a></li>
+                    <li><a href="shop.html" style="color: #ccc; text-decoration: none;">Shop</a></li>
+                    <li><a href="our story.html" style="color: #ccc; text-decoration: none;">Our Story</a></li>
+                </ul>
+            </div>
+
+
+            <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+                <h3>Products</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="shop.html" style="color: #ccc; text-decoration: none;">Water Bottles</a></li>
+                    <li><a href="accessories.html" style="color: #ccc; text-decoration: none;">Accessories</a></li>
+                </ul>
+            </div>
+
+
+            <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+                <h3>Customer Service</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="contact.html" style="color: #ccc; text-decoration: none;">Contact</a></li>
+                    <li><a href="login.html" style="color: #ccc; text-decoration: none;">Account</a></li>
+                    <li><a href="cart.html" style="color: #ccc; text-decoration: none;">Cart</a></li>
+                    <li><a href="tracking order.html" style="color: #ccc; text-decoration: none;">Tracking Order</a>
+                    </li>
+                </ul>
+            </div>
+
+
+            <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+                <h3>Policies</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="terms.html" style="color: #ccc; text-decoration: none;">Terms & Condition</a></li>
+                    <li><a href="access.html" style="color: #ccc; text-decoration: none;">Accessibility Statement</a>
+                    </li>
+                    <li><a href="refund.html" style="color: #ccc; text-decoration: none;">Refund & Return Policy</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+
+        <div style="text-align: center; margin-top: 40px;">
+            <p>© 2015 E Filter Bottles. All Rights Reserved</p>
+            <div style="margin-top: 10px;">
+                <a href="#" style="margin: 0 10px;"><img src="https://cdn-icons-png.flaticon.com/512/4628/4628653.png"
+                        height="40px" width="50px" alt="Facebook" /></a>
+                <a href="#" style="margin: 0 10px;"><img
+                        src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/photos-images/instagram-2-fwwb7v3b1sosfgmgmzs5wd.png/instagram-2-a4ak3fpuwds90u0kv8xre.png?_a=DATAg1AAZAA0"
+                        height="40px" width="50px" alt="Instagram" /></a>
+                <a href="#" style="margin: 0 10px;"><img src="https://cdn-icons-png.flaticon.com/512/255/255298.png"
+                        height="40px" width="50px" alt="Twitter" /></a>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+
+    <script>
+        function addToCart(productName) {
+            alert(productName + " added to cart!");
+        }
+
+        function addToCart(productName) {
+            alert(productName + " added to cart!");
+        }
+
+        const images = [
+            "Eco Friendly filter water bottles/image 2 (6).png",
+            "Eco Friendly filter water bottles/image 2 (16).png",
+            "Eco Friendly filter water bottles/image 2 (8).png",
+            "Eco Friendly filter water bottles/bottles 1.png",
+            ""
+        ];
+        let index = 0;
+        const slide = document.getElementById("productSlide");
+
+        function changeImage() {
+            index = (index + 1) % images.length;
+            slide.style.opacity = 0;
+            setTimeout(() => {
+                slide.src = images[index];
+                slide.style.opacity = 1;
+            }, 500);
+        }
+
+        setInterval(changeImage, 3000);
+        const testimonials = document.querySelectorAll('.testimonial-box');
+        let current = 0;
+
+        function showTestimonial(index) {
+            testimonials.forEach((t, i) => {
+                t.classList.remove('active');
+                if (i === index) t.classList.add('active');
+            });
+        }
+    </script>
+
+</body>
+
+</html>
